@@ -1,3 +1,14 @@
+* Fix media playback issues
+  * Dispose MediaPlayers when finished or failed
+  * Fix hanging when playing invalid files
+  * Fix images remaining locked when playing invalid files
+  * Fix crash calling isVideoPlaying()
+  * Fix stopAllAudio() only stopping the last playing occurrence of a file
+  * Clean up list of playing audio
+  * Stop previously playing video before starting a new one
+  * Close MIDI Sequencers when finished or failed
+  * Fix null pointer reference in MIDI sequencer
+
 * API calls
   * Rework to use reflection
   * Ensure support for fractional values as well as integers
