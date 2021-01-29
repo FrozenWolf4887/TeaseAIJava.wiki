@@ -3,6 +3,7 @@
   * Fix hanging when playing invalid files
   * Fix images remaining locked when playing invalid files
   * Fix crash calling isVideoPlaying()
+  * Fix images being unlocked when audio has finished playing
   * Fix stopAllAudio() only stopping the last playing occurrence of a file
   * Clean up list of playing audio
   * Stop previously playing video before starting a new one
