@@ -1,38 +1,38 @@
 * Fix media playback issues
-  * Dispose MediaPlayers when finished or failed
-  * Fix hanging when playing invalid files
-  * Fix images remaining locked when playing invalid files
-  * Fix crash calling isVideoPlaying()
-  * Fix images being unlocked when audio has finished playing
-  * Fix stopAllAudio() only stopping the last playing occurrence of a file
-  * Clean up list of playing audio
-  * Stop previously playing video before starting a new one
-  * Close MIDI Sequencers when finished or failed
-  * Fix null pointer reference in MIDI sequencer
+  [x] Dispose MediaPlayers when finished or failed
+  [x] Fix hanging when playing invalid files
+  [x] Fix images remaining locked when playing invalid files
+  [x] Fix crash calling stopVideo()
+  [x] Fix images being unlocked when audio has finished playing
+  [x] Fix stopAllAudio() only stopping the last playing occurrence of a file
+  [x] Clean up list of playing audio
+  [x] Stop previously playing video before starting a new one
+  [ ] Close MIDI Sequencers when finished or failed
+  [ ] Fix null pointer reference in MIDI sequencer
 
 * API calls
-  * Rework to use reflection
-  * Ensure support for fractional values as well as integers
+  [ ] Rework to use reflection
+  [ ] Ensure support for fractional values as well as integers
 
 * Personality settings
-  * Review and refactor if required
-  * (Spicy) Provide colour config for 'typing...' and nurse text perhaps
+  [ ] Review and refactor if required
+  [ ] (Spicy) Provide colour config for 'typing...' and nurse text perhaps
 
 * Lazy Sub Interface
-  * Could be prettier
-  * Allow for more and custom options possibly
+  [ ] Could be prettier
+  [ ] Allow for more and custom options possibly
 
 * Image ripping from reddit
-  * Determine current capability
-  * Improve if needed
+  [ ] Determine current capability
+  [ ] Improve if needed
 
 * Themes
-  * Support more configurations of a theme
-  * Allow components to register options at load time
-  * Use binding for dynamic theme updates
+  [ ] Support more configurations of a theme
+  [ ] Allow components to register options at load time
+  [ ] Use binding for dynamic theme updates
 
 * Statistic system
-  * Review and refactor if required
+  [ ] Review and refactor if required
 
 * Estim
-  * Review and test
+  [ ] Review and test
