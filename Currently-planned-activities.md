@@ -1,4 +1,4 @@
-* Fix media playback issues
+# Fix media playback issues
  - [x] Dispose MediaPlayers when finished or failed
  - [x] Fix hanging when playing invalid files
  - [x] Fix images remaining locked when playing invalid files
@@ -10,29 +10,107 @@
  - [ ] Close MIDI Sequencers when finished or failed
  - [ ] Fix null pointer reference in MIDI sequencer
 
-* API calls
- - [ ] Rework to use reflection
- - [ ] Ensure support for fractional values as well as integers
+# API calls
+- [ ] Rework to use reflection
+  - [ ] AddCheckBox
+  - [ ] AddEdgeStatistic
+  - [ ] AddFetishActivityStatistic
+  - [ ] AddModuleStatistic
+  - [ ] AddOptionsList
+  - [ ] AddResponseIndicator
+  - [ ] AddResponseRegex
+  - [ ] AddSettingsPanel
+  - [ ] AddSpinner
+  - [ ] AddStrokeStatistic
+  - [ ] AddStrokingBPM
+  - [ ] AddTextBox
+  - [ ] CreateInput
+  - [ ] CreateMediaURLFromFile
+  - [ ] Custom
+  - [ ] DebugMessage
+  - [ ] DeleteVar
+  - [ ] EndEdge
+  - [ ] EndSession
+  - [ ] ErrorMessage
+  - [ ] EstimAPI
+  - [ ] GetCurrentImageURL
+  - [ ] GetStrokingBPM
+  - [ ] GetThisSessionStatistics
+  - [ ] GetTypeSpeed
+  - [x] GetVar
+  - [ ] IgnoreCurrentModule
+  - [ ] IsEdging
+  - [ ] IsImagesLocked
+  - [ ] IsOnEdge
+  - [ ] IsPlayingVideo
+  - [ ] IsStroking
+  - [ ] IsVariable
+  - [ ] LoadCSS
+  - [ ] LockImages
+  - [ ] OpenLinkInBrowser
+  - [ ] :face_with_head_bandage: PlayAudio
+  - [ ] PlayCategoryVideo
+  - [ ] :face_with_head_bandage: PlayVideo
+  - [ ] RandomDouble
+  - [ ] RandomInteger
+  - [ ] RegisterResponse
+  - [ ] RegisterSupportedVariable
+  - [ ] RegisterVocab
+  - [ ] ReplaceVocabularies
+  - [ ] Run
+  - [ ] RunOnGuiThread
+  - [ ] SelectRandom
+  - [ ] SendCustomMessage
+  - [ ] SendInput
+  - [x] SendMessage
+  - [ ] SetActiveSender
+  - [ ] SetDate
+  - [ ] SetEdgeHold
+  - [ ] SetResponseIgnoreDisabled
+  - [ ] SetTempDate
+  - [ ] SetTempVar
+  - [ ] SetTextToSpeech
+  - [ ] SetTypeSpeed
+  - [x] SetVar
+  - [ ] ShowCategoryImage
+  - [x] ShowImage
+  - [ ] ShowTeaseImage
+  - [ ] Sleep
+  - [ ] StartEdge
+  - [ ] StartStroking
+  - [ ] StopAudio
+  - [ ] StopStroking
+  - [ ] StopVideo
+  - [ ] SystemMessage
+  - [ ] ToggleEdgeDetection
+  - [ ] ToggleEdgeHoldDetection
+  - [ ] ToggleModuleDetection
+  - [ ] ToggleStrokeDetection
+  - [ ] UnlockImages
+  - [ ] Wait
+  - [ ] WakeScriptThread
+  - [ ] WarningMessage
+- [ ] Ensure support for fractional values as well as integers
 
-* Personality settings
- - [ ] Review and refactor if required
- - [ ] (Spicy) Provide colour config for 'typing...' and nurse text perhaps
+# Personality settings
+- [ ] Review and refactor if required
+- [ ] (Spicy) Provide colour config for 'typing...' and nurse text perhaps
 
-* Lazy Sub Interface
- - [ ] Could be prettier
- - [ ] Allow for more and custom options possibly
+# Lazy Sub Interface
+- [ ] Could be prettier
+- [ ] Allow for more and custom options possibly
 
-* Image ripping from reddit
- - [ ] Determine current capability
- - [ ] Improve if needed
+# Image ripping from reddit
+- [ ] Determine current capability
+- [ ] Improve if needed
 
-* Themes
- - [ ] Support more configurations of a theme
- - [ ] Allow components to register options at load time
- - [ ] Use binding for dynamic theme updates
+# Themes
+- [ ] Support more configurations of a theme
+- [ ] Allow components to register options at load time
+- [ ] Use binding for dynamic theme updates
 
-* Statistic system
- - [ ] Review and refactor if required
+# Statistic system
+- [ ] Review and refactor if required
 
-* Estim
- - [ ] Review and test
+# Estim
+- [ ] Review and test
