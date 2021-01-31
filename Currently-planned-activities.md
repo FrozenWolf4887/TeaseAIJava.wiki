@@ -2,6 +2,7 @@
  - [x] Dispose MediaPlayers when finished or failed
  - [x] Fix hanging when playing invalid files
  - [x] Fix images remaining locked when playing invalid files
+ - [x] Fix crash when playing unrecognised video formats
  - [x] Fix crash calling stopVideo()
  - [x] Fix images being unlocked when audio has finished playing
  - [x] Fix stopAllAudio() only stopping the last playing occurrence of a file
