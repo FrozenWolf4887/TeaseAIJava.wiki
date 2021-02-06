@@ -91,11 +91,13 @@
   - [ ] Wait
   - [ ] WakeScriptThread
   - [ ] WarningMessage
-- [ ] Ensure support for fractional values as well as integers
+- [x] Ensure support for fractional values as well as integers
+- [x] Ensure support for null parameters with explicit signature handlers
 
 # Personality settings
 - [ ] Review and refactor if required
-- [ ] (Spicy) Provide colour config for 'typing...' and nurse text perhaps
+- [ ] Fix panels becoming duplicated and empty after a second run of TAJ (as seen with Mischevious)
+- [ ] Add support for colour settings
 
 # Lazy Sub Interface
 - [ ] Could be prettier
