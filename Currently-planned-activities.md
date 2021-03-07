@@ -101,6 +101,7 @@
 
 # Internals
 - [ ] Resolve cause of log message "SEVERE: Tried to add same text instance multiple times."
+- [ ] Avoid use of script thread as synchronisation monitor
 
 # Personality settings
 - [ ] Review and refactor if required
