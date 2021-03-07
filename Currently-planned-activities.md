@@ -8,8 +8,9 @@
  - [x] Fix stopAllAudio() only stopping the last playing occurrence of a file
  - [x] Clean up list of playing audio
  - [x] Stop previously playing video before starting a new one
- - [ ] Close MIDI Sequencers when finished or failed
+ - [x] Close MIDI Sequencers when finished or failed
  - [ ] Fix null pointer reference in MIDI sequencer
+ - [ ] Honour delay parameters when unable to show media
 
 # API calls
 - [ ] Rework to use reflection
@@ -93,6 +94,13 @@
   - [ ] WarningMessage
 - [x] Ensure support for fractional values as well as integers
 - [x] Ensure support for null parameters with explicit signature handlers
+
+# Error feedback
+- [ ] Show error message in place of blank image when an image couldn't be displayed
+- [ ] Show error message in place of blank image when a video couldn't be displayed
+
+# Internals
+- [ ] Resolve cause of log message "SEVERE: Tried to add same text instance multiple times."
 
 # Personality settings
 - [ ] Review and refactor if required
