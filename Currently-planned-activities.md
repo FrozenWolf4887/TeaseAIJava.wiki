@@ -50,9 +50,9 @@
   - [ ] LoadCSS
   - [ ] LockImages
   - [ ] OpenLinkInBrowser
-  - [ ] :face_with_head_bandage: PlayAudio
+  - [x] PlayAudio
   - [ ] PlayCategoryVideo
-  - [ ] :face_with_head_bandage: PlayVideo
+  - [x] PlayVideo
   - [ ] RandomDouble
   - [ ] RandomInteger
   - [ ] RegisterResponse
